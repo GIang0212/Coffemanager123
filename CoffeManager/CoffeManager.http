@@ -1,0 +1,6 @@
+@CoffeManager_HostAddress = http://localhost:5256
+
+GET {{CoffeManager_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

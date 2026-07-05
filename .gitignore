@@ -1,0 +1,21 @@
+# =====================
+# ASP.NET Core
+# =====================
+bin/
+obj/
+*.user
+*.suo
+.vs/
+appsettings.Development.json
+
+# =====================
+# Node / Vue
+# =====================
+node_modules/
+dist/
+.env
+
+# =====================
+# Logs
+# =====================
+*.log
